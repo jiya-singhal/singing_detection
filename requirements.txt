@@ -1,0 +1,11 @@
+# Core audio processing
+librosa>=0.10.0
+numpy>=1.21.0
+
+# AI models for voice detection
+pyannote.audio>=3.1.0
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# Authentication for Hugging Face models
+huggingface_hub>=0.16.0
